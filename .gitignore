@@ -1,0 +1,54 @@
+# Local secrets and runtime env files
+.env
+.env.*
+**/.env
+**/.env.*
+!**/.env.example
+!**/.env.mock
+!**/.env.real.example
+
+# Logs and local runtime output
+*.log
+logs/
+tmp/
+temp/
+.cache/
+
+# Load-test generated artifacts
+load/results/*
+!load/results/.gitkeep
+*.tar
+*.tar.gz
+
+# Docker/database local artifacts
+work/
+volumes/
+runtime/
+data/
+dumps/
+*.dump
+*.sql.gz
+*.sqlite
+*.sqlite3
+
+# JavaScript/Next.js dependencies and build output
+node_modules/
+.next/
+dist/
+build/
+coverage/
+
+# Python virtualenvs, caches, and bytecode
+.venv/
+venv/
+env/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.pyo
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
